@@ -1,11 +1,16 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { NAV_ITEMS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 
+const sectionIdOf = (href: string) => href.split("#")[1];
+
 export function Navigation() {
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("");
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -19,7 +24,7 @@ export function Navigation() {
   }, []);
 
   useEffect(() => {
-    const sectionIds = NAV_ITEMS.map((item) => item.href.replace("#", ""));
+    const sectionIds = NAV_ITEMS.map((item) => sectionIdOf(item.href)).filter(Boolean);
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -39,6 +44,11 @@ export function Navigation() {
     return () => observer.disconnect();
   }, []);
 
+  const isActive = (href: string) => {
+    const sectionId = sectionIdOf(href);
+    return sectionId ? activeSection === sectionId : pathname === href;
+  };
+
   return (
     <motion.header
       initial={{ y: -100 }}
@@ -55,9 +65,9 @@ export function Navigation() {
         className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8"
         aria-label="メインナビゲーション"
       >
-        <a href="#hero" className="text-lg font-bold text-foreground">
+        <Link href="/#hero" className="text-lg font-bold text-foreground">
           SL
-        </a>
+        </Link>
 
         {/* Mobile menu button */}
         <button
@@ -87,17 +97,17 @@ export function Navigation() {
         <ul className="hidden items-center gap-1 sm:flex sm:gap-2">
           {NAV_ITEMS.map((item) => (
             <li key={item.href}>
-              <a
+              <Link
                 href={item.href}
                 className={cn(
                   "rounded-md px-3 py-2 text-sm transition-colors",
-                  activeSection === item.href.replace("#", "")
+                  isActive(item.href)
                     ? "text-primary"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
                 {item.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -109,18 +119,18 @@ export function Navigation() {
           <ul className="flex flex-col px-4 py-2">
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
-                <a
+                <Link
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
                   className={cn(
                     "block rounded-md px-3 py-3 text-sm transition-colors",
-                    activeSection === item.href.replace("#", "")
+                    isActive(item.href)
                       ? "text-primary"
                       : "text-muted-foreground hover:text-foreground"
                   )}
                 >
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>

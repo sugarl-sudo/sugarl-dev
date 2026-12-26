@@ -57,3 +57,21 @@ export interface NavItem {
   label: string;
   href: string;
 }
+
+export interface WorkExample {
+  task: string;
+  ai: string;
+  human: string;
+}
+
+export interface ProcessStep {
+  title: string;
+  description: string;
+  outcome: string;
+}
+
+export interface Credential {
+  title: string;
+  description: string;
+  link?: { label: string; href: string };
+}
