@@ -24,7 +24,7 @@ export function Hero({ profile }: HeroProps) {
         variants={staggerContainer}
         initial="hidden"
         animate="visible"
-        className="relative z-10 mx-auto flex w-full max-w-6xl items-end justify-between gap-4 px-4 sm:px-6 lg:px-8"
+        className="relative z-10 mx-auto flex w-full max-w-6xl flex-col gap-6 sm:flex-row sm:items-end sm:justify-between px-4 sm:px-6 lg:px-8"
       >
         {/* Left — name + short intro */}
         <div>
@@ -36,9 +36,15 @@ export function Hero({ profile }: HeroProps) {
           </motion.h1>
           <motion.p
             variants={fadeInUp}
+            className="mt-2 text-sm font-medium text-primary"
+          >
+            {profile.title}
+          </motion.p>
+          <motion.p
+            variants={fadeInUp}
             className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground"
           >
-            {profile.university} {profile.department}
+            {profile.bio}
           </motion.p>
         </div>
 

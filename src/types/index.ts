@@ -39,8 +39,6 @@ export interface Profile {
   nameEn: string;
   title: string;
   bio: string;
-  university: string;
-  department: string;
   email: string;
   github?: string;
   twitter?: string;

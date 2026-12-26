@@ -12,6 +12,6 @@ export const NAV_ITEMS: NavItem[] = [
 export const SITE_CONFIG = {
   title: "Portfolio | Yuta Sato",
   description:
-    "佐藤裕太のポートフォリオサイト - MathAI研究・インターン・プロジェクト",
+    "佐藤裕太のポートフォリオサイト - 経歴・研究・プロジェクト",
   url: "https://yutasato.dev",
 };
