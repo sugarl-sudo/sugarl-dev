@@ -1,13 +1,13 @@
-import { Paper, Experience, Project, Profile } from "@/types";
+import { Paper, Experience, Project, Profile, Work } from "@/types";
 
 export const profile: Profile = {
   name: "佐藤 裕太",
   nameEn: "Yuta Sato",
   title: "MLエンジニア",
-  bio: "機械学習とAIの開発に携わっています。千葉大学大学院の川本・計良研究室では、数学の問題を解くAIの推論を研究しました。",
+  bio: "MLエンジニア。AIモデルの評価と改善、データ分析、学習基盤の開発をしています。",
   email: "sato.yuta0112@gmail.com",
   github: "sugarl-sudo",
-  twitter: "sugarL_sudo",
+  twitter: "sugar_t3ch",
   linkedin: "%E8%A3%95%E5%A4%AA-%E4%BD%90%E8%97%A4-0a5580317",
   skills: [
     {
@@ -88,10 +88,19 @@ export const papers: Paper[] = [
 
 export const experiences: Experience[] = [
   {
+    id: "exp-0",
+    company: "ZOZO",
+    role: "MLエンジニア",
+    period: "2026/04-現在",
+    description: "",
+    achievements: [],
+    technologies: [],
+  },
+  {
     id: "exp-1",
     company: "ZOZO",
-    role: "エンジニア インターン",
-    period: "2025年8月 - 現在",
+    role: "エンジニア 内定者アルバイト",
+    period: "2025/08-2026/03",
     description: "",
     achievements: [],
     technologies: [],
@@ -172,5 +181,30 @@ export const projects: Project[] = [
     technologies: ["Python", "PyTorch"],
     githubUrl: "https://github.com/HiroshiKERA/calt-codebase",
     featured: false,
+  },
+];
+
+/** トップページの点描と対になる仕事。並びは page.tsx の図形の順番と揃える */
+export const works: Work[] = [
+  {
+    title: "商品画像を分類し、クリック率を調べる",
+    description:
+      "ZOZOで、商品画像の背景をGemini APIで自動分類し、背景の有無とクリック率の関係を統計的に検証しました。",
+    link: {
+      label: "ZOZO TECH BLOGで読む",
+      href: "https://techblog.zozo.com/entry/background-ctr-analysis",
+    },
+  },
+  {
+    title: "AIにも、解きやすい順番がある",
+    description:
+      "掛け算は右の桁から書くと楽になります。AIに合う順番を自動で見つける方法を提案し、6つの課題で成功率を約10%からほぼ100%に上げました。",
+    link: { label: "論文を読む", href: "https://arxiv.org/abs/2506.23875" },
+  },
+  {
+    title: "数式を学ばせる道具、CALT",
+    description:
+      "計算代数の問題をAIに学習させるオープンソースのライブラリです。問題と答えの作成から、モデルの学習までをまとめて扱えます。",
+    link: { label: "GitHubで見る", href: "https://github.com/HiroshiKERA/calt" },
   },
 ];

@@ -47,15 +47,15 @@ pnpm dlx shadcn@latest add button
 - `src/app/` — Next.js App Router pages and layouts
 - `src/components/` — Reusable React components
 - `src/components/ui/` — shadcn/ui primitives (Button, Card, etc.)
-- `src/components/sections/` — Page sections (Hero, About, Papers, Experience, Projects, Contact)
+- `src/components/` — Page parts: Act (one screen paired with one dot shape), DotField, RowList, TechBelt, Closing
 - `src/lib/` — Utility functions, CMS client, constants
 - `src/lib/notion.ts` or `src/lib/microcms.ts` — CMS data fetching logic
 - `src/types/` — Shared TypeScript type definitions
 
 ### Design Patterns
 
-- **Bento Grid layout**: Cards arranged in a CSS Grid with varying spans (`col-span-2`, `row-span-2`) for visual hierarchy. Use Tailwind grid utilities.
-- **Scroll-triggered animations**: Use Framer Motion's `useInView` / `whileInView` for reveal effects as sections enter the viewport.
+- **Dot field**: `DotField` draws a full-screen canvas of dots behind elements marked `data-act`. Each act pairs with one shape and one flat poster colour; everything after the acts sits on opaque sections above the canvas.
+- **Scroll-triggered animations**: Use Framer Motion's `whileInView` for movement only. Content must stay readable before it animates and under reduced motion.
 - **Server Components by default**: Fetch CMS data in Server Components. Use `"use client"` only for interactive/animated components.
 - **shadcn/ui convention**: Components installed into `src/components/ui/` via CLI. Customize through `cn()` utility and Tailwind classes, not by modifying the component source directly.
 
@@ -72,4 +72,4 @@ Store in `.env.local` (gitignored). Access via `process.env` in Server Component
 - Use `cn()` (from `src/lib/utils.ts`) to merge Tailwind classes conditionally.
 - Prefer Tailwind utilities over custom CSS. Use `globals.css` only for CSS variables (theme colors, fonts).
 - Framer Motion variants should be defined as constants near the component, not inline.
-- Japanese text content is expected. Set `lang="ja"` on `<html>` and use appropriate font (e.g., Noto Sans JP via `next/font`).
+- Japanese text content is expected. Set `lang="ja"` on `<html>` and use appropriate font (Zen Kaku Gothic New via `next/font`).
