@@ -41,6 +41,15 @@ export const processSteps: ProcessStep[] = [
 
 export const credentials: Credential[] = [
   {
+    title: "商品画像の分類とデータ分析",
+    description:
+      "ZOZOで、商品画像の背景をAIで自動分類し、背景の有無とクリック率の関係を統計的に調べました。進め方と結果を会社の技術ブログで公開しています。",
+    link: {
+      label: "ZOZO TECH BLOGで読む",
+      href: "https://techblog.zozo.com/entry/background-ctr-analysis",
+    },
+  },
+  {
     title: "企業でのAI開発",
     description:
       "複数の企業のインターンで、行動ログから日記を作るAIの試作版や画像解析AIを開発しました。データエンジニアとしての業務も経験しています。",
