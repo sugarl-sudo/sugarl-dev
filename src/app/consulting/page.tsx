@@ -124,7 +124,7 @@ export default async function ConsultingPage() {
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
             開発と研究の実績です。個人でお受けした業務改善の事例は、これから掲載していきます。
           </p>
-          <div className="mt-8 grid gap-x-10 gap-y-10 md:grid-cols-3">
+          <div className="mt-8 grid gap-10 md:grid-cols-2">
             {credentials.map((credential) => (
               <div key={credential.title} className="flex flex-col">
                 <h3 className="font-semibold text-foreground">{credential.title}</h3>
