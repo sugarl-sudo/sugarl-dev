@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# sugarl-dev
 
-## Getting Started
+Yuta Sato のポートフォリオサイトです。https://sugarl-dev.vercel.app で公開しています。
 
-First, run the development server:
+- `/`：実績（論文、開発、経歴）
+- `/consulting`：相談ページ
+
+## 開発
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev     # http://localhost:3000
+pnpm lint
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+論文、経歴、開発の一覧は Notion から取得します。環境変数 `NOTION_API_KEY` などがない場合は `src/lib/data.ts` の内容を表示します。Notion の変更がサイトに出るまで、最大で1日ほどかかります。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+構成とデザインの方針は [CLAUDE.md](CLAUDE.md) にあります。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 公開
 
-## Learn More
+Vercel が GitHub と連携していて、ブランチへの push で確認用、`main` へのマージで本番のデプロイが作られます。
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+マージ後に本番が変わらないときは、`main` の最新コミットに Vercel のステータスが付いているかを確認してください。付いていなければデプロイ自体が作られていないので、Vercel の Deployments から同じ内容の確認用デプロイを「Promote to Production」で公開できます。
