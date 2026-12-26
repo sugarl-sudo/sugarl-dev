@@ -3,10 +3,8 @@ import { Paper, Experience, Project, Profile } from "@/types";
 export const profile: Profile = {
   name: "佐藤 裕太",
   nameEn: "Yuta Sato",
-  title: "大学院生 / MLエンジニア",
-  bio: "千葉大学大学院 川本・計良研究室に所属する修士2年。MathAIの研究に取り組みながら、複数企業でMLエンジニア・データエンジニアとしてのインターンシップ経験を積んでいます。",
-  university: "千葉大学大学院",
-  department: "川本・計良研究室（修士2年）",
+  title: "MLエンジニア",
+  bio: "機械学習とAIの開発に携わっています。千葉大学大学院の川本・計良研究室では、数学の問題を解くAIの推論を研究しました。",
   email: "sato.yuta0112@gmail.com",
   github: "sugarl-sudo",
   twitter: "sugarL_sudo",

@@ -1,8 +1,7 @@
 ## プロフィール記述欄
 - 氏名: 佐藤裕太
-- 所属: 千葉大学大学院
-  - 学年: 修士2年
-  - 研究室: 川本・計良研究室
+- 職種: MLエンジニア
+- 出身研究室: 千葉大学大学院 川本・計良研究室
   - 研究室Webサイト: https://www.kawa-lab.org/
 - Githubリンク: https://github.com/sugarl-sudo
 - Qiitaリンク: https://qiita.com/sugarl-sudo
