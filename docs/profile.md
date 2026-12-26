@@ -5,7 +5,7 @@
   - 研究室Webサイト: https://www.kawa-lab.org/
 - Githubリンク: https://github.com/sugarl-sudo
 - Qiitaリンク: https://qiita.com/sugarl-sudo
-- X.comのリンク: https://x.com/sugarL_sudo
+- X.comのリンク: https://x.com/sugar_t3ch
 - Linkedinのリンク: https://www.linkedin.com/in/%E8%A3%95%E5%A4%AA-%E4%BD%90%E8%97%A4-0a5580317/
 - メールアドレス: sato.yuta0112@gmail.com
 

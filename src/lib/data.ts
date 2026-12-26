@@ -7,7 +7,7 @@ export const profile: Profile = {
   bio: "MLエンジニア。AIモデルの評価と改善、データ分析、学習基盤の開発をしています。",
   email: "sato.yuta0112@gmail.com",
   github: "sugarl-sudo",
-  twitter: "sugarL_sudo",
+  twitter: "sugar_t3ch",
   linkedin: "%E8%A3%95%E5%A4%AA-%E4%BD%90%E8%97%A4-0a5580317",
   skills: [
     {
