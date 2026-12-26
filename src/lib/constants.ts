@@ -1,17 +1,14 @@
 import { NavItem } from "@/types";
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: "Experience", href: "/#experience" },
-  { label: "Skills", href: "/#skills" },
-  { label: "Papers", href: "/#papers" },
-  { label: "Projects", href: "/#projects" },
-  { label: "Contact", href: "/#contact" },
-  { label: "業務改善の相談", href: "/consulting" },
+  { label: "論文", href: "/#papers" },
+  { label: "経歴", href: "/#experience" },
+  { label: "相談", href: "/consulting" },
 ];
 
 export const SITE_CONFIG = {
-  title: "Portfolio | Yuta Sato",
+  title: "佐藤裕太 | MLエンジニア",
   description:
-    "佐藤裕太のポートフォリオサイト - 経歴・研究・プロジェクト",
+    "MLエンジニア佐藤裕太のポートフォリオ。仕事、論文、経歴と、業務改善の相談窓口。",
   url: "https://yutasato.dev",
 };

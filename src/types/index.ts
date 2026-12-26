@@ -73,3 +73,9 @@ export interface Credential {
   description: string;
   link?: { label: string; href: string };
 }
+
+export interface Work {
+  title: string;
+  description: string;
+  link: { label: string; href: string };
+}
